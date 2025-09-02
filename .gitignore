@@ -1,0 +1,7 @@
+# Build outputs
+*.o
+*.out
+*.exe
+*.gch
+*.dSYM/
+converter
